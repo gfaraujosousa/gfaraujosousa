@@ -1,12 +1,12 @@
 <div align="center">
 
-# Gabriel Francisco
+# Gabriel Francisco Araújo Sousa
 
-### Full Stack Developer · Web & Desktop · Product Engineering
+### Full Stack Software Engineer · Product Engineering · Web & Desktop
 
-From product interfaces to APIs, native apps, and delivery pipelines.
+From problem to software: product interfaces, APIs, native apps, and delivery pipelines.
 
-**Goiânia, Brazil**
+**Goiânia, Brazil** · Engenheiro de software full stack · Portfolio at **[as7.dev](https://as7.dev/)**
 
 <a href="https://www.linkedin.com/in/gfaraujosousa/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge" alt="Connect with Gabriel on LinkedIn"></a>
 <a href="https://as7.dev/"><img src="https://img.shields.io/badge/Portfolio-AS7-18181B?style=for-the-badge" alt="Explore my portfolio"></a>
@@ -18,28 +18,30 @@ From product interfaces to APIs, native apps, and delivery pipelines.
 
 ## About me
 
-I'm a full stack developer building SaaS products, web applications, and desktop tools. I work across the product: shaping the interface, implementing business rules, integrating services, and preparing software for delivery.
+I'm Gabriel Francisco, a full stack software engineer building SaaS products, web applications, and desktop tools. I work across the product: shaping the interface, implementing business rules, integrating services, and preparing software for delivery.
 
 My recent projects bring together **Rust, TypeScript, Python, React, and Laravel**. I enjoy work where the interface and the underlying system need equal attention: a block editor that preserves drafts during conflicts, a desktop app that updates from signed releases, or a video tool that connects a timeline to a rendering engine.
 
-I co-founded **Psidex** and study Software Engineering at **Estácio**. My programming journey started with a Minecraft server in 2013; today, games and content creation still give me practical problems to build for.
+I co-founded **PsiDex** and study Software Engineering at **Estácio**. My programming journey started with a Minecraft server in 2013; today, games and content creation still give me practical problems to build for.
 
 I also contribute to **PokéLDN** and publish my own community plugins, connecting desktop tooling with ESP32 hardware and Pokémon games.
 
 ## Selected work
 
-Several of my recent projects are in private repositories. The summaries below describe the work without exposing their source code.
+Several of my recent projects are in private repositories. The summaries below describe the work without exposing their source code; each one has a case study with real screenshots on **[as7.dev/en/projects](https://as7.dev/en/projects/)**.
 
 | Project | What I'm working on | Technologies |
 | :--- | :--- | :--- |
 | **[PokéLDN Plugins](https://github.com/gfaraujosousa/pokeldn-plugins)** · Public | Community extensions for single-trade evolution, Gen 3 legendary respawns and shiny RNG, quality-of-life tools, and a custom trainer battle. | Python · ESP32 · Gen 3 tooling |
-| **Psidex** · Pre-launch | Practice management software for independent psychologists, bringing clinical records, scheduling, and finances into one product. | Laravel · React · TypeScript · PostgreSQL |
-| **NahNotes** · In development | A workspace for notes, projects, and structured databases, with a block editor, autosave, conflict detection, and a shared web/desktop interface. | Rust · Axum · React · Tauri · PostgreSQL |
-| **Bielson Tracker** · In development | A desktop administration app and client web portal for tracking Pokémon collection deliveries, with progress updates, reports, and signed desktop updates. | Rust · Axum · SvelteKit · Tauri · SQLite |
-| **Biel Editor** · In development | A local video editor with a visual timeline, compositing, audio tracks, GPU rendering, and integration with AI coding tools through MCP. | Rust · egui · Axum |
+| **[PsiDex](https://as7.dev/en/projects/psidex/)** · Pre-launch | Practice management software for independent psychologists, bringing clinical records, scheduling, and finances into one product. | Laravel · React · TypeScript · PostgreSQL |
+| **[NahNotes](https://as7.dev/en/projects/nahnotes/)** · In development | A workspace for notes, projects, and structured databases, with a block editor, autosave, conflict detection, and a shared web/desktop interface. | Rust · Axum · React · Tauri · PostgreSQL |
+| **[Bielson Tracker](https://as7.dev/en/projects/bielson-tracker/)** · In development | A desktop administration app and client web portal for tracking Pokémon collection deliveries, with progress updates, reports, and signed desktop updates. | Rust · Axum · SvelteKit · Tauri · SQLite |
+| **[Biel Editor](https://as7.dev/en/projects/biel-editor/)** · In development | A local video editor with a visual timeline, compositing, audio tracks, GPU rendering, and integration with AI coding tools through MCP. | Rust · egui · Axum |
 | **[LoL Settings Changer](https://github.com/gfaraujosousa/lol-settings-changer)** · Public | A Windows utility to save, apply, and restore League of Legends settings profiles, with backups, validation, and a multilingual interface. | React · TypeScript · Tauri |
+| **[Pidea](https://pidea.app/)** · Live | Development contribution to a SaaS that turns what you capture by WhatsApp, audio, or link into ideas and scripts with stages. | Laravel · Inertia.js · React |
+| **[Ocurve](https://ocurve.com.br/)** · Live | Development contribution to a scheduling SaaS with WhatsApp reminders and client follow-ups for beauty professionals. | Next.js · React · TypeScript |
 
-I've also contributed to a collaborative **Python video-processing pipeline**, including caption previews, rendering controls, and browser layout fixes.
+I've also contributed to a collaborative **Python video-processing pipeline**, including caption previews, rendering controls, and browser layout fixes, and I deliver websites for businesses and professionals — see the [commercial projects](https://as7.dev/en/projects/#commercial).
 
 ## Open source & hardware
 
@@ -91,6 +93,6 @@ I create Pokémon content as **[Bielson](https://www.youtube.com/@notbielson)**.
 
 ### [Let's connect →](https://www.linkedin.com/in/gfaraujosousa/)
 
-[Portfolio](https://as7.dev/) · [Résumé](https://as7.dev/en/resume/) · [YouTube](https://www.youtube.com/@notbielson)
+[Portfolio](https://as7.dev/en/) · [Portfólio em português](https://as7.dev/) · [Résumé](https://as7.dev/en/resume/) · [Currículo](https://as7.dev/curriculo/) · [YouTube](https://www.youtube.com/@notbielson)
 
 </div>
